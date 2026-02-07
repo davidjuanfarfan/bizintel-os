@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Env / secrets
+.env
+.env.*
+**/application_default_credentials.json
+**/credentials*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Data (no subir datos locales)
+data/warehouse.db
+data/bizintel.db
+data/staging/
+data/raw/
+# Ignore local data (real)
+data/*
+!data/sample/
+!data/sample/**

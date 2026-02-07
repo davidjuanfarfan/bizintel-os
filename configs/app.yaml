@@ -1,0 +1,3 @@
+backend: sqlite
+sqlite_path: data/warehouse.db
+bq_dataset: bizintel-os.bizintel
